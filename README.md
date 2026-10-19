@@ -1,60 +1,44 @@
-## Hi there 👋 I'm Danny Alfandi
+# Hi, I'm Danny Alfandi 👋
 
-🎯 **Full-Stack & Backend Developer** | Passionate about **Data Science & AI**  
-💡 Building solutions that connect backend logic, mobile apps, and meaningful data.
+**Backend Developer | Magento 2 & Laravel Specialist**
+Also building with Go, Node.js, Python (FastAPI), and Flutter.
 
----
-
-### 🚀 About Me
-- 🧑‍💻 3+ years of experience in backend & full-stack development
-- ⚙️ Skilled with Docker, Git workflows, and database design (PostgreSQL, MongoDB)
-- 🤖 Exploring data-driven development & AI-assisted automation
-- 📍 Based in Surabaya, Indonesia 🇮🇩
-- 🌱 Currently learning advanced data analysis and ML model integration
-- ERP Experience: Yes
-- Hobbies: Watching anime, surfing the web for information
-- Preferred Work Environment: Friendly
+📍 Surabaya, Indonesia · 💼 Open to **remote full-time and freelance** roles
 
 ---
 
-### 🛠️ Tech Stack
-**Backend:** Node.js (Express), Magento 2
-**Fullstack:** Laravel (PHP)
-**Database:** Mysql, PostgreSQL, MongoDB  
-**Mobile:** Flutter (GetX, Dio, Camera, Geo Location)  
-**DevOps:** Docker, GitHub Actions  
-**Data Science:** Python (Pandas, Scikit-learn), Kaggle  
+## About
 
----
+I'm a backend developer with 3.5 years of experience building and maintaining e-commerce and business systems for multiple clients. My core strength is **Magento 2 and Laravel**: custom modules, payment and ERP-style integrations, and keeping production stores and internal systems running reliably.
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dannyalfandi&show_icons=true&theme=radical" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dannyalfandi&layout=compact&theme=radical" height="150"/>
-</p>
+Outside client work, I build portfolio projects to go deeper on architecture, testing, and ML-backed services (see below).
 
----
+## Tech Stack
 
-### 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/danny-alfandi-496374196)
-[![Email](https://img.shields.io/badge/Email-dannyalfandi%40gmail.com-red?style=for-the-badge&logo=gmail)](mailto:dannyalfandi@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=vercel)](https://portfolio-tb8a.onrender.com)
+| Area | Tools |
+|---|---|
+| **Core** | PHP, Laravel, Magento 2 |
+| **Backend** | Node.js (Express, TypeScript, Prisma), Go (Gin, GORM), Python (FastAPI) |
+| **Frontend / Mobile** | Next.js, Vue 3, Flutter |
+| **Databases** | MySQL, PostgreSQL, MongoDB, Redis |
+| **DevOps** | Docker, Docker Compose, GitHub Actions |
+| **Data / ML** | Pandas, scikit-learn, MLflow |
 
----
+## Featured Projects
 
-> 💬 “Code for impact, not for stars.”
+- **[AI-Powered Inventory & Sales Intelligence System](https://github.com/dannyalfandi/AI-Powered-Inventory-Sales-Intelligence-System)**
+  Go/Gin REST API with RBAC, Flutter admin app, and a Python forecasting service. 1,613 automated tests, Docker Compose, CI.
+- **Enterprise AI Knowledge Assistant**
+  RAG platform on Node.js, TypeScript, Prisma, and pgvector, with a Flutter client.
+- **Customer Churn Prediction**
+  FastAPI ML service with MLflow tracking, PostgreSQL, and a Streamlit dashboard.
+- **Multi-tenant E-Commerce Analytics SaaS**
+  Laravel 13 with PostgreSQL row-level security for tenant isolation.
 
-<!--
-**dannyalfandi/dannyalfandi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Most of my commercial work is for private clients under NDA, so it isn't public.
 
-Here are some ideas to get you started:
+## Get in Touch
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📧 [dannyalfandi@gmail.com](mailto:dannyalfandi@gmail.com)
+- 💼 [LinkedIn](https://linkedin.com/in/danny-alfandi-496374196)
+- 🌐 [Portfolio](https://portfolio-frontend-tau-olive.vercel.app)
