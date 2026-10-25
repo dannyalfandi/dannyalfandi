@@ -30,10 +30,6 @@ Outside client work, I build portfolio projects to go deeper on architecture, te
   Go/Gin REST API with RBAC, Flutter admin app, and a Python forecasting service. 1,613 automated tests, Docker Compose, CI.
 - **Enterprise AI Knowledge Assistant**
   RAG platform on Node.js, TypeScript, Prisma, and pgvector, with a Flutter client.
-- **Customer Churn Prediction**
-  FastAPI ML service with MLflow tracking, PostgreSQL, and a Streamlit dashboard.
-- **Multi-tenant E-Commerce Analytics SaaS**
-  Laravel 13 with PostgreSQL row-level security for tenant isolation.
 
 > Most of my commercial work is for private clients under NDA, so it isn't public.
 
