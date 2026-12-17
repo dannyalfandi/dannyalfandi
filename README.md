@@ -1,35 +1,25 @@
 # Hi, I'm Danny Alfandi 👋
 
-**Backend Developer | Magento 2 & Laravel Specialist**
-Also building with Go, Node.js, Python (FastAPI), and Flutter.
-
-📍 Surabaya, Indonesia · 💼 Open to **remote full-time and freelance** roles
-
 ---
 
 ## About
 
-I'm a backend developer with 3.5 years of experience building and maintaining e-commerce and business systems for multiple clients. My core strength is **Magento 2 and Laravel**: custom modules, payment and ERP-style integrations, and keeping production stores and internal systems running reliably.
-
-Outside client work, I build portfolio projects to go deeper on architecture, testing, and ML-backed services (see below).
+Full-Stack Developer in Surabaya, Indonesia. 3+ years of professional experience building e-commerce platforms, ERP systems and APIs with PHP/Laravel, Magento 2 and Node.js, plus mobile apps in Flutter.
 
 ## Tech Stack
 
-| Area | Tools |
-|---|---|
-| **Core** | PHP, Laravel, Magento 2 |
-| **Backend** | Node.js (Express, TypeScript, Prisma), Go (Gin, GORM), Python (FastAPI) |
-| **Frontend / Mobile** | Next.js, Vue 3, Flutter |
-| **Databases** | MySQL, PostgreSQL, MongoDB, Redis |
-| **DevOps** | Docker, Docker Compose, GitHub Actions |
-| **Data / ML** | Pandas, scikit-learn, MLflow |
+- **Backend:** PHP, Laravel, Node.js, Express.js, REST APIs, GraphQL, CodeIgniter, Magento 2, Python
+- **Frontend & Mobile:** HTML, CSS, JavaScript, TypeScript, Flutter
+- **Database:** MySQL, PostgreSQL, MongoDB, SQL Server, Redis
+- **DevOps & Tools:** Git, GitHub, GitLab, Docker, n8n, CI, Claude Code
+- **AI & Data:** AI-assisted development, Pandas, NumPy, Scikit-learn, EDA
 
 ## Featured Projects
 
-- **[AI-Powered Inventory & Sales Intelligence System](https://github.com/dannyalfandi/AI-Powered-Inventory-Sales-Intelligence-System)**
-  Go/Gin REST API with RBAC, Flutter admin app, and a Python forecasting service. 1,613 automated tests, Docker Compose, CI.
-- **Enterprise AI Knowledge Assistant**
-  RAG platform on Node.js, TypeScript, Prisma, and pgvector, with a Flutter client.
+- [AI Knowledge Assistant (RAG)](https://github.com/dannyalfandi/AI-Knowledge-Assistant-RAG): Node.js, TypeScript, Prisma, PostgreSQL + pgvector, Flutter
+- [Inventory & Sales Intelligence Platform](https://github.com/dannyalfandi/AI-Powered-Inventory-Sales-Intelligence-System): Go (Gin, GORM), PostgreSQL, Redis, Flutter, FastAPI
+
+Currently studying Japanese, working toward JLPT N3.
 
 > Most of my commercial work is for private clients under NDA, so it isn't public.
 
